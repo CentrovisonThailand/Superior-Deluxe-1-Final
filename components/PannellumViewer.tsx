@@ -26,7 +26,7 @@ export default function PannellumViewer() {
     script.onload = () => {
       window.pannellum.viewer('panorama-container', {
         type: 'equirectangular',
-        panorama: '/image/Executive Twin Final.jpg',
+        panorama: '/image/Superior Deluxe 1 Final.jpg',
         autoLoad: true,
         autoRotate: -2,
       });
